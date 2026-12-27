@@ -1,0 +1,54 @@
+{
+  "generatedAt": "2026-12-27T15:03:16.037Z",
+  "fps": 30,
+  "totalFrames": 637,
+  "totalSeconds": 21.233333333333334,
+  "shots": [
+    {
+      "id": "shot-01",
+      "kind": "statement",
+      "startSeconds": 0,
+      "durationSeconds": 5.533333333333333,
+      "audioStartSeconds": 0.16666666666666666,
+      "audioDurationSeconds": 4.992,
+      "audioFile": "assets/audio/shot-01.mp3"
+    },
+    {
+      "id": "shot-02",
+      "kind": "flow",
+      "startSeconds": 5.533333333333333,
+      "durationSeconds": 4.866666666666666,
+      "audioStartSeconds": 5.7,
+      "audioDurationSeconds": 4.32,
+      "audioFile": "assets/audio/shot-02.mp3"
+    },
+    {
+      "id": "shot-03",
+      "kind": "duplex",
+      "startSeconds": 10.4,
+      "durationSeconds": 6.2,
+      "audioStartSeconds": 10.566666666666666,
+      "audioDurationSeconds": 5.664,
+      "audioFile": "assets/audio/shot-03.mp3"
+    },
+    {
+      "id": "shot-04",
+      "kind": "compare",
+      "startSeconds": 16.6,
+      "durationSeconds": 4.633333333333334,
+      "audioStartSeconds": 16.766666666666666,
+      "audioDurationSeconds": 4.08,
+      "audioFile": "assets/audio/shot-04.mp3"
+    }
+  ],
+  "warnings": [],
+  "files": [
+    "index.html",
+    "compositions/01-statement.html",
+    "compositions/02-flow.html",
+    "compositions/03-duplex.html",
+    "compositions/04-compare.html",
+    "hyperframes.json",
+    "meta.json"
+  ]
+}

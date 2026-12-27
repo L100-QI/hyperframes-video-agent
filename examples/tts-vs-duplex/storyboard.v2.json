@@ -1,0 +1,62 @@
+{
+  "title": "TTS 和双工语音的区别",
+  "series": "声音的两条路",
+  "oneIdea": "TTS 像照稿朗读的播音员，双工模型像会听、会回应、可被打断的面试官。",
+  "shots": [
+    {
+      "id": "shot-01",
+      "kind": "statement",
+      "kicker": "语音合成 · TTS",
+      "lead": "它，只会",
+      "punch": "念稿",
+      "labelA": "写好的文字",
+      "labelB": "发出的声",
+      "narration": "一句话要念出来，交给语音合成。"
+    },
+    {
+      "id": "shot-02",
+      "kind": "flow",
+      "kicker": "单向输出",
+      "title": "只去，不回",
+      "emphasis": "不回",
+      "nodes": [
+        { "label": "写好的文字" },
+        { "label": "朗读出的声" }
+      ],
+      "forwardLabel": "只输出",
+      "returnLabel": "不会回话",
+      "narration": "它照着稿子读，不会接着你的话往下聊。"
+    },
+    {
+      "id": "shot-03",
+      "kind": "duplex",
+      "kicker": "双工模型 · 实时对话",
+      "title": "边听，边回应",
+      "emphasis": "回应",
+      "leftLabel": "你",
+      "rightLabel": "模型",
+      "leftNote": "说话 / 插话",
+      "rightNote": "边听边回应",
+      "interruptLabel": "你插话",
+      "stopLabel": "停",
+      "narration": "另一种叫双工模型：它会边听边回应，你插话时还会停下来。"
+    },
+    {
+      "id": "shot-04",
+      "kind": "compare",
+      "kicker": "一句话记住",
+      "left": {
+        "label": "TTS",
+        "role": "播音员",
+        "note": "照着稿子读"
+      },
+      "right": {
+        "label": "双工模型",
+        "role": "面试官",
+        "note": "会听 · 会追问"
+      },
+      "centerLabel": "≠",
+      "narration": "一个像播音员，一个像面试官。"
+    }
+  ]
+}

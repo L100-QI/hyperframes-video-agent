@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>TTS 和双工语音的区别</title>
+    <link rel="stylesheet" href="assets/fonts/noto-sans-sc.css" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #0B1226;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="17.366667"
+      data-width="1920"
+      data-height="1080"
+      data-fps="30"
+    >
+    <div
+      id="shot-01"
+      class="clip"
+      data-composition-id="shot-01"
+      data-composition-src="compositions/01-statement.html"
+      data-start="0"
+      data-duration="3.533333"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+    ></div>
+    <div
+      id="shot-02"
+      class="clip"
+      data-composition-id="shot-02"
+      data-composition-src="compositions/02-flow.html"
+      data-start="3.533333"
+      data-duration="3.966667"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+    ></div>
+    <div
+      id="shot-03"
+      class="clip"
+      data-composition-id="shot-03"
+      data-composition-src="compositions/03-duplex.html"
+      data-start="7.5"
+      data-duration="6.366667"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+    ></div>
+    <div
+      id="shot-04"
+      class="clip"
+      data-composition-id="shot-04"
+      data-composition-src="compositions/04-compare.html"
+      data-start="13.866667"
+      data-duration="3.5"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+    ></div>
+
+    <audio
+      id="voice-shot-01"
+      class="clip"
+      src="assets/audio/shot-01.mp3"
+      data-start="0.166667"
+      data-duration="3"
+      data-track-index="3"
+      data-volume="1"
+    ></audio>
+    <audio
+      id="voice-shot-02"
+      class="clip"
+      src="assets/audio/shot-02.mp3"
+      data-start="3.7"
+      data-duration="3.432"
+      data-track-index="3"
+      data-volume="1"
+    ></audio>
+    <audio
+      id="voice-shot-03"
+      class="clip"
+      src="assets/audio/shot-03.mp3"
+      data-start="7.666667"
+      data-duration="5.832"
+      data-track-index="3"
+      data-volume="1"
+    ></audio>
+    <audio
+      id="voice-shot-04"
+      class="clip"
+      src="assets/audio/shot-04.mp3"
+      data-start="14.033333"
+      data-duration="2.952"
+      data-track-index="3"
+      data-volume="1"
+    ></audio>
+    </div>
+    <script>
+      (() => {
+        const tl = gsap.timeline({ paused: true });
+        window.__timelines = window.__timelines || {};
+        window.__timelines["main"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>

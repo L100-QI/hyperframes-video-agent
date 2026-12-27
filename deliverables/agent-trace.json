@@ -1,0 +1,346 @@
+﻿[
+    {
+        "id":  1,
+        "at":  "2026-12-27T15:02:04.760Z",
+        "type":  "stage",
+        "stage":  "queued",
+        "message":  "任务已创建，正在启动嵌入的 Pi 会话。"
+    },
+    {
+        "id":  2,
+        "at":  "2026-12-27T15:02:04.762Z",
+        "type":  "stage",
+        "stage":  "storyboard",
+        "message":  "Pi 会话启动：加载工作流 skill 与百炼文本模型。"
+    },
+    {
+        "id":  3,
+        "at":  "2026-12-27T15:02:04.852Z",
+        "type":  "info",
+        "stage":  "storyboard",
+        "message":  "已加载技能：bailian-short-video、hyperframes；可用工具：read、write、edit、ls、validate_storyboard、synthesize_narration、build_project、check_composition、render_video"
+    },
+    {
+        "id":  4,
+        "at":  "2026-12-27T15:02:09.952Z",
+        "type":  "tool_start",
+        "stage":  "storyboard",
+        "tool":  "read",
+        "message":  "调用工具：read"
+    },
+    {
+        "id":  5,
+        "at":  "2026-12-27T15:02:09.953Z",
+        "type":  "tool_start",
+        "stage":  "storyboard",
+        "tool":  "ls",
+        "message":  "调用工具：ls"
+    },
+    {
+        "id":  6,
+        "at":  "2026-12-27T15:02:09.959Z",
+        "type":  "tool_end",
+        "stage":  "storyboard",
+        "tool":  "ls",
+        "message":  "工具 ls 执行完成"
+    },
+    {
+        "id":  7,
+        "at":  "2026-12-27T15:02:09.961Z",
+        "type":  "tool_end",
+        "stage":  "storyboard",
+        "tool":  "read",
+        "message":  "工具 read 执行完成"
+    },
+    {
+        "id":  8,
+        "at":  "2026-12-27T15:02:35.738Z",
+        "type":  "tool_start",
+        "stage":  "storyboard",
+        "tool":  "write",
+        "message":  "调用工具：write"
+    },
+    {
+        "id":  9,
+        "at":  "2026-12-27T15:02:35.741Z",
+        "type":  "tool_end",
+        "stage":  "storyboard",
+        "tool":  "write",
+        "message":  "工具 write 执行完成"
+    },
+    {
+        "id":  10,
+        "at":  "2026-12-27T15:02:38.102Z",
+        "type":  "tool_start",
+        "stage":  "storyboard",
+        "tool":  "validate_storyboard",
+        "message":  "调用工具：校验分镜"
+    },
+    {
+        "id":  11,
+        "at":  "2026-12-27T15:02:38.111Z",
+        "type":  "stage",
+        "stage":  "storyboard",
+        "message":  "分镜校验通过：storyboard.v1.json，statement → flow → duplex → compare"
+    },
+    {
+        "id":  12,
+        "at":  "2026-12-27T15:02:38.114Z",
+        "type":  "tool_end",
+        "stage":  "storyboard",
+        "tool":  "validate_storyboard",
+        "message":  "工具 validate_storyboard 执行完成"
+    },
+    {
+        "id":  13,
+        "at":  "2026-12-27T15:02:48.125Z",
+        "type":  "tool_start",
+        "stage":  "storyboard",
+        "tool":  "write",
+        "message":  "调用工具：write"
+    },
+    {
+        "id":  14,
+        "at":  "2026-12-27T15:02:48.127Z",
+        "type":  "tool_end",
+        "stage":  "storyboard",
+        "tool":  "write",
+        "message":  "工具 write 执行完成"
+    },
+    {
+        "id":  15,
+        "at":  "2026-12-27T15:02:57.390Z",
+        "type":  "tool_start",
+        "stage":  "storyboard",
+        "tool":  "write",
+        "message":  "调用工具：write"
+    },
+    {
+        "id":  16,
+        "at":  "2026-12-27T15:02:57.397Z",
+        "type":  "tool_end",
+        "stage":  "storyboard",
+        "tool":  "write",
+        "message":  "工具 write 执行完成"
+    },
+    {
+        "id":  17,
+        "at":  "2026-12-27T15:02:58.648Z",
+        "type":  "tool_start",
+        "stage":  "storyboard",
+        "tool":  "validate_storyboard",
+        "message":  "调用工具：校验分镜"
+    },
+    {
+        "id":  18,
+        "at":  "2026-12-27T15:02:58.651Z",
+        "type":  "stage",
+        "stage":  "storyboard",
+        "message":  "分镜校验通过：storyboard.json，statement → flow → duplex → compare"
+    },
+    {
+        "id":  19,
+        "at":  "2026-12-27T15:02:58.651Z",
+        "type":  "tool_end",
+        "stage":  "storyboard",
+        "tool":  "validate_storyboard",
+        "message":  "工具 validate_storyboard 执行完成"
+    },
+    {
+        "id":  20,
+        "at":  "2026-12-27T15:03:00.524Z",
+        "type":  "tool_start",
+        "stage":  "voice",
+        "tool":  "synthesize_narration",
+        "message":  "调用工具：调用百炼 TTS 配音"
+    },
+    {
+        "id":  21,
+        "at":  "2026-12-27T15:03:00.527Z",
+        "type":  "stage",
+        "stage":  "voice",
+        "message":  "开始逐镜调用百炼 TTS，以真实音频时长决定时间轴。"
+    },
+    {
+        "id":  22,
+        "at":  "2026-12-27T15:03:00.530Z",
+        "type":  "info",
+        "stage":  "voice",
+        "message":  "shot-01 调用百炼 TTS 合成（TTS就是照着稿子把文字朗读成声音，只单向输出。）"
+    },
+    {
+        "id":  23,
+        "at":  "2026-12-27T15:03:03.585Z",
+        "type":  "info",
+        "stage":  "voice",
+        "message":  "shot-01 配音完成：4.992 秒，43 字符"
+    },
+    {
+        "id":  24,
+        "at":  "2026-12-27T15:03:03.586Z",
+        "type":  "info",
+        "stage":  "voice",
+        "message":  "shot-02 调用百炼 TTS 合成（每次合成彼此独立，读完就结束，不会接着你的话聊。）"
+    },
+    {
+        "id":  25,
+        "at":  "2026-12-27T15:03:05.824Z",
+        "type":  "info",
+        "stage":  "voice",
+        "message":  "shot-02 配音完成：4.320 秒，45 字符"
+    },
+    {
+        "id":  26,
+        "at":  "2026-12-27T15:03:05.826Z",
+        "type":  "info",
+        "stage":  "voice",
+        "message":  "shot-03 调用百炼 TTS 合成（双工模型边听边回应还保留上下文，用户一插话就停下处理。）"
+    },
+    {
+        "id":  27,
+        "at":  "2026-12-27T15:03:10.495Z",
+        "type":  "info",
+        "stage":  "voice",
+        "message":  "shot-03 配音完成：5.664 秒，52 字符"
+    },
+    {
+        "id":  28,
+        "at":  "2026-12-27T15:03:10.496Z",
+        "type":  "info",
+        "stage":  "voice",
+        "message":  "shot-04 调用百炼 TTS 合成（一个是照稿念的播音员，一个是能被打断的面试官。）"
+    },
+    {
+        "id":  29,
+        "at":  "2026-12-27T15:03:13.916Z",
+        "type":  "info",
+        "stage":  "voice",
+        "message":  "shot-04 配音完成：4.080 秒，44 字符"
+    },
+    {
+        "id":  30,
+        "at":  "2026-12-27T15:03:13.919Z",
+        "type":  "stage",
+        "stage":  "voice",
+        "message":  "配音完成，语音合计 19.056 秒，预计成片 21.23 秒。"
+    },
+    {
+        "id":  31,
+        "at":  "2026-12-27T15:03:13.920Z",
+        "type":  "tool_end",
+        "stage":  "voice",
+        "tool":  "synthesize_narration",
+        "message":  "工具 synthesize_narration 执行完成"
+    },
+    {
+        "id":  32,
+        "at":  "2026-12-27T15:03:15.870Z",
+        "type":  "tool_start",
+        "stage":  "build",
+        "tool":  "build_project",
+        "message":  "调用工具：生成 HyperFrames 工程"
+    },
+    {
+        "id":  33,
+        "at":  "2026-12-27T15:03:15.874Z",
+        "type":  "stage",
+        "stage":  "build",
+        "message":  "按真实配音时长生成 HyperFrames 工程与 4 个场景。"
+    },
+    {
+        "id":  34,
+        "at":  "2026-12-27T15:03:16.037Z",
+        "type":  "stage",
+        "stage":  "build",
+        "message":  "工程已生成，总长 21.233333 秒。"
+    },
+    {
+        "id":  35,
+        "at":  "2026-12-27T15:03:16.038Z",
+        "type":  "tool_end",
+        "stage":  "build",
+        "tool":  "build_project",
+        "message":  "工具 build_project 执行完成"
+    },
+    {
+        "id":  36,
+        "at":  "2026-12-27T15:03:18.947Z",
+        "type":  "tool_start",
+        "stage":  "check",
+        "tool":  "check_composition",
+        "message":  "调用工具：运行 HyperFrames 全量检查"
+    },
+    {
+        "id":  37,
+        "at":  "2026-12-27T15:03:18.948Z",
+        "type":  "stage",
+        "stage":  "check",
+        "message":  "运行 HyperFrames 全量检查（lint / 布局 / 对比度 / 运行时）。"
+    },
+    {
+        "id":  38,
+        "at":  "2026-12-27T15:03:29.406Z",
+        "type":  "stage",
+        "stage":  "check",
+        "message":  "HyperFrames 检查通过：0 个错误，0 个警告。"
+    },
+    {
+        "id":  39,
+        "at":  "2026-12-27T15:03:29.407Z",
+        "type":  "tool_end",
+        "stage":  "check",
+        "tool":  "check_composition",
+        "message":  "工具 check_composition 执行完成"
+    },
+    {
+        "id":  40,
+        "at":  "2026-12-27T15:03:30.699Z",
+        "type":  "tool_start",
+        "stage":  "render",
+        "tool":  "render_video",
+        "message":  "调用工具：渲染成片并做机器验收"
+    },
+    {
+        "id":  41,
+        "at":  "2026-12-27T15:03:40.409Z",
+        "type":  "stage",
+        "stage":  "render",
+        "message":  "开始 HyperFrames 交付质量渲染（第 1 次）。"
+    },
+    {
+        "id":  42,
+        "at":  "2026-12-27T15:04:06.706Z",
+        "type":  "stage",
+        "stage":  "qa",
+        "message":  "渲染完成，执行 ffprobe、音量检测、逐镜抽帧与交付验收。"
+    },
+    {
+        "id":  43,
+        "at":  "2026-12-27T15:04:07.598Z",
+        "type":  "stage",
+        "stage":  "qa",
+        "message":  "验收通过 · 时长 21.234s · 分辨率 1920×1080 · 帧率 30.00fps · 视频 h264 · 音频 aac（2声道） · 音量 mean -24.5 dB / max -5.5 dB。"
+    },
+    {
+        "id":  44,
+        "at":  "2026-12-27T15:04:07.600Z",
+        "type":  "tool_end",
+        "stage":  "render",
+        "tool":  "render_video",
+        "message":  "工具 render_video 执行完成"
+    },
+    {
+        "id":  45,
+        "at":  "2026-12-27T15:04:12.376Z",
+        "type":  "stage",
+        "stage":  "completed",
+        "message":  "任务完成：成片 21.234 秒，机器验收通过，等待用户试听确认。"
+    },
+    {
+        "id":  46,
+        "at":  "2026-12-27T15:04:12.377Z",
+        "type":  "assistant",
+        "stage":  "completed",
+        "message":  "- 主题：TTS 与双工语音的区别——单向朗读 vs 双向可打断对话\n- 成片 21.234s，1920×1080 / 30fps，4 镜\n- 镜头：①TTS 是按稿朗读的单向输出 ②每次合成彼此独立、读完即止 ③双工模型边听边回应、插话即停 ④播音员 ≠ 面试官收束\n- 路径：output/final.mp4（抽帧 output/frames/01–04.png）\n- QA：机器验收通过，音量 mean -24.5 dB / max -5.5 dB，0 error / 0 warning\n- 最终试听请以人工播放 output/final.mp4 确认为准"
+    }
+]

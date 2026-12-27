@@ -1,0 +1,63 @@
+{
+  "title": "TTS和双工语音：单向朗读与双向对话",
+  "series": "语音AI入门",
+  "oneIdea": "TTS只是按稿朗读的单向输出，端到端双工语音能在同一会话里边听边回应、保留上下文并可被打断。",
+  "shots": [
+    {
+      "id": "shot-01",
+      "kind": "statement",
+      "kicker": "语音AI第一课",
+      "lead": "照稿",
+      "punch": "出声",
+      "labelA": "写好的文字",
+      "labelB": "朗读的声音",
+      "narration": "TTS就是照着稿子把文字朗读成声音的机器。"
+    },
+    {
+      "id": "shot-02",
+      "kind": "flow",
+      "kicker": "只去不回",
+      "title": "每次合成都独立",
+      "emphasis": "独立",
+      "nodes": [
+        { "label": "交稿" },
+        { "label": "朗读" },
+        { "label": "读完" }
+      ],
+      "forwardLabel": "按稿输出",
+      "returnLabel": "不会接话",
+      "narration": "它读完就散场，不记上一句，也不会跟你继续聊。"
+    },
+    {
+      "id": "shot-03",
+      "kind": "duplex",
+      "kicker": "同一个会话",
+      "title": "边听边回应",
+      "emphasis": "边听边回应",
+      "leftLabel": "用户",
+      "rightLabel": "模型",
+      "leftNote": "随时插一句",
+      "rightNote": "保留上下文",
+      "interruptLabel": "等一下",
+      "stopLabel": "停",
+      "narration": "双工模型边听边回应，用户插话时能停下来处理新内容。"
+    },
+    {
+      "id": "shot-04",
+      "kind": "compare",
+      "kicker": "一句话记住",
+      "left": {
+        "label": "播音员",
+        "role": "照稿读",
+        "note": "单向输出，读稿不接话"
+      },
+      "right": {
+        "label": "面试官",
+        "role": "对话",
+        "note": "能追问也能被打断"
+      },
+      "centerLabel": "≠",
+      "narration": "TTS是播音员，双工是能被打断的面试官，完全不同。"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "TTS和双工语音：单向朗读与双向对话",
+  "model": "cosyvoice-v2",
+  "voice": "longxiaochun_v2",
+  "shots": [
+    {
+      "id": "shot-01",
+      "text": "TTS就是照着稿子把文字朗读成声音，只单向输出。",
+      "audioFile": "project/assets/audio/shot-01.mp3",
+      "durationSeconds": 4.992,
+      "characters": 43,
+      "model": "cosyvoice-v2",
+      "voice": "longxiaochun_v2"
+    },
+    {
+      "id": "shot-02",
+      "text": "每次合成彼此独立，读完就结束，不会接着你的话聊。",
+      "audioFile": "project/assets/audio/shot-02.mp3",
+      "durationSeconds": 4.32,
+      "characters": 45,
+      "model": "cosyvoice-v2",
+      "voice": "longxiaochun_v2"
+    },
+    {
+      "id": "shot-03",
+      "text": "双工模型边听边回应还保留上下文，用户一插话就停下处理。",
+      "audioFile": "project/assets/audio/shot-03.mp3",
+      "durationSeconds": 5.664,
+      "characters": 52,
+      "model": "cosyvoice-v2",
+      "voice": "longxiaochun_v2"
+    },
+    {
+      "id": "shot-04",
+      "text": "一个是照稿念的播音员，一个是能被打断的面试官。",
+      "audioFile": "project/assets/audio/shot-04.mp3",
+      "durationSeconds": 4.08,
+      "characters": 44,
+      "model": "cosyvoice-v2",
+      "voice": "longxiaochun_v2"
+    }
+  ],
+  "totalSpeechSeconds": 19.056
+}

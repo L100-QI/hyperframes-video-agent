@@ -1,0 +1,118 @@
+{
+  "exitCode": 0,
+  "report": {
+    "ok": true,
+    "strict": false,
+    "browserSkipped": false,
+    "lint": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "filesScanned": 5
+    },
+    "runtime": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": []
+    },
+    "layout": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "duration": 21.233333,
+      "samples": [
+        1.18,
+        3.539,
+        5.898,
+        8.257,
+        10.617,
+        12.976,
+        15.335,
+        17.694,
+        20.054,
+        21.2
+      ],
+      "transitionSamples": [],
+      "transitionSamplesDropped": 0,
+      "tolerance": 2,
+      "totalIssueCount": 0,
+      "truncated": false,
+      "faceCheck": {
+        "ran": true,
+        "candidates": 0,
+        "faces": 0
+      }
+    },
+    "motion": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": false,
+      "samples": 0
+    },
+    "contrast": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": true,
+      "samples": [
+        1.18,
+        5.898,
+        10.617,
+        15.335,
+        20.054
+      ],
+      "checked": 55,
+      "passed": 55
+    },
+    "craft": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": true,
+      "step": 0.125,
+      "samples": 171
+    },
+    "audio": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": []
+    },
+    "hdr": {
+      "autoPromotion": null,
+      "inspection": "available"
+    },
+    "snapshots": {
+      "enabled": false,
+      "files": [],
+      "times": [],
+      "findingFiles": []
+    },
+    "saved": {
+      "id": "8383b3f6-195d-4f38-98aa-133a55a8fe1b",
+      "revision": null,
+      "report": "D:\\lin\\Deepseek\\对话\\hyperframes-video-agent\\runs\\job-my5z8ixi-854510\\project\\.hyperframes\\artifacts\\checks\\8383b3f6-195d-4f38-98aa-133a55a8fe1b.json",
+      "attribution": "unversioned"
+    },
+    "_meta": {
+      "version": "0.10.78",
+      "updateAvailable": false,
+      "skillsOutdated": 0,
+      "skillsMissing": 0
+    }
+  }
+}

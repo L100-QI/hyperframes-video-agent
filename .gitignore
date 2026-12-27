@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.tmp/
+.tools/
+runs/
+renders/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+Thumbs.db
+
+.hyperframes/
+

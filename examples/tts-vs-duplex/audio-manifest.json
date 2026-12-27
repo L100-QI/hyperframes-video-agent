@@ -1,0 +1,44 @@
+{
+  "title": "TTS 和双工语音的区别",
+  "model": "cosyvoice-v2",
+  "voice": "longxiaochun_v2",
+  "shots": [
+    {
+      "id": "shot-01",
+      "text": "一句话要念出来，交给语音合成。",
+      "audioFile": "project/assets/audio/shot-01.mp3",
+      "durationSeconds": 3,
+      "characters": 28,
+      "model": "cosyvoice-v2",
+      "voice": "longxiaochun_v2"
+    },
+    {
+      "id": "shot-02",
+      "text": "它照着稿子读，不会接着你的话往下聊。",
+      "audioFile": "project/assets/audio/shot-02.mp3",
+      "durationSeconds": 3.432,
+      "characters": 34,
+      "model": "cosyvoice-v2",
+      "voice": "longxiaochun_v2"
+    },
+    {
+      "id": "shot-03",
+      "text": "另一种叫双工模型：它会边听边回应，你插话时还会停下来。",
+      "audioFile": "project/assets/audio/shot-03.mp3",
+      "durationSeconds": 5.832,
+      "characters": 51,
+      "model": "cosyvoice-v2",
+      "voice": "longxiaochun_v2"
+    },
+    {
+      "id": "shot-04",
+      "text": "一个像播音员，一个像面试官。",
+      "audioFile": "project/assets/audio/shot-04.mp3",
+      "durationSeconds": 2.952,
+      "characters": 26,
+      "model": "cosyvoice-v2",
+      "voice": "longxiaochun_v2"
+    }
+  ],
+  "totalSpeechSeconds": 15.216
+}
